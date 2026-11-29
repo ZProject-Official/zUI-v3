@@ -1,0 +1,20 @@
+.menu_keybind {
+  display: flex;
+  justify-content: flex-end;
+  min-width: 0;
+  font-family: var(--custom-menu-font, sans-serif);
+  font-size: var(--menu-item-right-size);
+
+  .zui_keycap {
+    min-width: 2em;
+    min-height: 1.6em;
+    padding: 0.2em 0.45em;
+    font-size: 0.85em;
+  }
+}
+.menu_keybind_prompt {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 0.8em;
+}

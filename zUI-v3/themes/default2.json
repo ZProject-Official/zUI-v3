@@ -1,0 +1,49 @@
+{
+  "extends": "default",
+  "_theme": {
+    "name": "zSquad Océan",
+    "author": "Soren (Discord: justsoren.)",
+    "description": "Exemple d'héritage : reprend le thème default et ne change que l'accent (bleu) et le style du menu."
+  },
+  "menu": {
+    "corner_radius": 0.9,
+    "hover_style": "rod",
+    "colors": {
+      "primary": "#4C8DFF",
+      "subtitle": "#C9DCFF",
+      "items_counter": "#8DB5FF"
+    }
+  },
+  "info": {
+    "colors": { "primary": "#4C8DFF" }
+  },
+  "context": {
+    "colors": { "primary": "#4C8DFF" }
+  },
+  "modal": {
+    "colors": {
+      "primary": "#4C8DFF",
+      "border": "rgba(76, 141, 255, 0.12)"
+    }
+  },
+  "help": {
+    "colors": {
+      "primary": "#4C8DFF",
+      "key_background": "#EAF1FF",
+      "key_text": "#0F1B33",
+      "key_border": "rgba(76, 141, 255, 0.55)"
+    }
+  },
+  "notifications": {
+    "colors": { "primary": "#4C8DFF" }
+  },
+  "radial": {
+    "colors": { "primary": "#4C8DFF" }
+  },
+  "skillcheck": {
+    "colors": { "zone": "#4C8DFF" }
+  },
+  "interaction": {
+    "colors": { "primary": "#4C8DFF" }
+  }
+}

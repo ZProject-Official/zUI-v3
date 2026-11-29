@@ -1,0 +1,12 @@
+.context_accordion_chevron {
+  width: 1em;
+  height: 1em;
+  color: #fff;
+  stroke: #fff;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform 180ms ease;
+
+  &.expanded { transform: rotate(180deg); }
+}

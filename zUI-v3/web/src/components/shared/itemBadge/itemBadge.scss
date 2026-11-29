@@ -1,0 +1,13 @@
+.item_badge {
+  display: block;
+  width: var(--item-badge-size, 1em);
+  height: var(--item-badge-size, 1em);
+  flex: 0 0 auto;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.item_badge_icon {
+  width: var(--item-badge-size, 1em) !important;
+  height: var(--item-badge-size, 1em) !important;
+}

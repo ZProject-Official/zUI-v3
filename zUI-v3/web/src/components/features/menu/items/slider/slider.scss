@@ -1,0 +1,30 @@
+.menu_slider {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8%;
+
+  > span {
+    min-width: 3ch;
+    color: white;
+    font-family: var(--custom-menu-font, sans-serif);
+    font-size: var(--menu-item-description-size);
+    text-align: right;
+  }
+}
+
+.menu_slider_track {
+  width: 70%;
+  height: calc(var(--menu-item-icon-height) * 0.35);
+  overflow: hidden;
+  border-radius: 100em;
+  background: rgba(17, 17, 17, 0.5);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.menu_slider_progress {
+  height: 100%;
+  border-radius: inherit;
+  transition: width 0.18s ease;
+}

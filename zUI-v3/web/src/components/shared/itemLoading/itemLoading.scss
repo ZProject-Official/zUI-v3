@@ -1,0 +1,23 @@
+.item_loading_slot {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  width: 0.85em;
+  margin-left: 0.3em;
+  font-size: var(--menu-item-right-size, inherit);
+}
+
+.item_loading_spinner {
+  width: 0.7em;
+  height: 0.7em;
+  border: 0.12em solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: item-loading-spin 0.8s linear infinite;
+}
+
+@keyframes item-loading-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .item_loading_spinner { animation-duration: 2s; }
+}

@@ -1,0 +1,39 @@
+.zui_keycap {
+  min-width: 1.8rem;
+  min-height: 1.75rem;
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.3rem 0.45rem;
+  box-sizing: border-box;
+  border: 1px solid;
+  font-family: inherit;
+  font-size: 0.68rem;
+  line-height: 1;
+  font-weight: 700;
+  white-space: nowrap;
+  box-shadow:
+    0 2px 0 rgba(0, 0, 0, 0.25),
+    inset 0 -2px 0 rgba(0, 0, 0, 0.12);
+
+  svg {
+    width: 1rem;
+    height: 1rem;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+}
+
+.zui_keycap--gamepad {
+  border-radius: 999px !important;
+}
+.zui_keycap--mouse {
+  min-width: 2.15rem;
+}
+.zui_keycap--outline {
+  box-shadow: none;
+}
+

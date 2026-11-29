@@ -1,0 +1,200 @@
+#menu {
+  --menu-banner-title-size: clamp(0.75rem, 2vh, 2rem);
+  --menu-banner-subtitle-size: clamp(0.65rem, 1.5vh, 1.4rem);
+  --menu-info-size: clamp(0.65rem, 1.4vh, 1.2rem);
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+  container-type: inline-size;
+
+  .menu_animated_text {
+    display: inline-block;
+    max-width: 100%;
+  }
+
+  #menu_banner {
+    width: 100%;
+    position: relative;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+
+    #menu_banner_image {
+      width: 100%;
+      height: 100%;
+      display: block;
+      object-fit: contain;
+    }
+
+    #menu_banner_overlay {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+
+      #menu_banner_overlay_title {
+        font-size: var(--menu-banner-title-size);
+        line-height: 1.05;
+        text-align: center;
+      }
+
+      #menu_banner_overlay_subtitle {
+        margin-top: 0.1em;
+        font-size: var(--menu-banner-subtitle-size);
+        line-height: 1.1;
+        text-align: center;
+      }
+    }
+  }
+
+  #menu_informations {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+    padding: min(1%, 4px) min(2.5%, 10px);
+
+    #menu_description {
+      flex: 1;
+      min-width: 0;
+      font-size: var(--menu-info-size);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    #menu_items_counter {
+      flex-shrink: 0;
+      font-size: var(--menu-info-size);
+      white-space: nowrap;
+    }
+  }
+
+  #menu_items {
+    width: 100%;
+    box-sizing: border-box;
+    overflow: hidden;
+    transition: height 0.5s ease;
+    will-change: height;
+    position: relative;
+
+    .menu_items_panel {
+      width: 100%;
+    }
+
+    .menu_items_panel,
+    .menu_items_panel>div {
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+
+    .menu_items_panel>div {
+      overflow-x: hidden;
+    }
+
+    .menu_items_panel::-webkit-scrollbar,
+    .menu_items_panel>div::-webkit-scrollbar {
+      display: none;
+      width: 0;
+      height: 0;
+    }
+
+    #hover-bar {
+      position: absolute;
+      pointer-events: none;
+      z-index: 1;
+      box-sizing: border-box;
+    }
+
+    .menu_item_content {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  #menu_tabs {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    box-sizing: border-box;
+    position: relative;
+
+    .menu_tab {
+      position: relative;
+    }
+
+    .menu_tab_active {
+      position: absolute;
+      top: 0;
+      left: 0;
+      display: block;
+      pointer-events: none;
+    }
+  }
+
+  #menu_indicator {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+
+  #menu_selected_item_description {
+    width: 100%;
+    box-sizing: border-box;
+    padding: min(2.5%, 10px);
+    font-size: var(--menu-info-size);
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+}
+
+#menu_breadcrumb {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  overflow: hidden;
+  padding: 0 2.5%;
+  font-size: clamp(0.55rem, 1.1vh, 0.95rem);
+  font-weight: 400;
+  line-height: 1.2;
+  white-space: nowrap;
+
+  .menu_breadcrumb_entry {
+    display: inline-flex;
+    align-items: center;
+    min-width: 0;
+    flex-shrink: 1;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .menu_breadcrumb_entry:last-child {
+    flex-shrink: 0;
+  }
+
+  .menu_breadcrumb_separator {
+    margin: 0 0.45em;
+    opacity: 0.6;
+  }
+
+  .menu_breadcrumb_current {
+    font-weight: 600;
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "_theme": {
+    "name": "zSquad",
+    "author": "Soren (Discord: justsoren.)",
+    "description": "Thème par défaut de zUI — graphite profond, rouge zSquad #FF3837, typo Sora."
+  },
+  "menu": {
+    "width": 9.5,
+    "default_position": {
+      "x": "3.8%",
+      "y": "3.8%"
+    },
+    "display_banner": true,
+    "display_informations": true,
+    "display_controls_indicator": true,
+    "display_breadcrumb": true,
+    "description_position": "menu",
+    "corner_radius": 0.6,
+    "perspective": false,
+    "gap": true,
+    "padding": true,
+    "shadow": true,
+    "hover_style": "modern",
+    "checkbox_style": "advanced",
+    "list_scroll_speed": 30,
+    "animations": {
+      "onOpen": "popIn",
+      "onClose": "popOut",
+      "onItems": "fadeIn",
+      "onText": "fadeIn",
+      "onSwitch": true,
+      "onSelect": true,
+      "onScroll": true
+    },
+    "colors": {
+      "background": "rgba(15, 15, 18, 0.9)",
+      "primary": "#FF3837",
+      "secondary": "#1C1C21",
+      "informations": "#17171B",
+      "controls_indicator": "#17171B",
+      "title": "#FFFFFF",
+      "subtitle": "#FFC9C8",
+      "description": "#ABABB5",
+      "items": {
+        "label": "#F4F4F6",
+        "description": "#ABABB5"
+      },
+      "items_counter": "#FF8584",
+      "breadcrumb": "#ABABB5"
+    },
+    "sound": true,
+    "font": "https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&display=swap",
+    "max_visible_items": 10
+  },
+  "info": {
+    "width": 9.5,
+    "default_position": {
+      "x": "96.2%",
+      "y": "3.8%",
+      "anchor": "top-right"
+    },
+    "corner_radius": 0.6,
+    "perspective": false,
+    "shadow": true,
+    "animations": {
+      "onOpen": "popIn",
+      "onClose": "popOut",
+      "onUpdate": "fadeIn"
+    },
+    "colors": {
+      "primary": "#FF3837",
+      "background": "rgba(15, 15, 18, 0.92)",
+      "text": "#F4F4F6"
+    },
+    "font": "https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&display=swap"
+  },
+  "context": {
+    "width": 14,
+    "display_banner": true,
+    "description_position": "menu",
+    "corner_radius": 0.6,
+    "perspective": false,
+    "padding": false,
+    "gap": false,
+    "shadow": false,
+    "hover_style": "modern",
+    "checkbox_style": "advanced",
+    "animations": {
+      "onOpen": "popIn",
+      "onClose": "popOut",
+      "onItems": "fadeIn",
+      "onSelect": true
+    },
+    "colors": {
+      "background": "rgba(15, 15, 18, 0.92)",
+      "primary": "#FF3837",
+      "secondary": "#1C1C21",
+      "description_background": "#1C1C21",
+      "items": {
+        "label": "#F4F4F6",
+        "description": "#ABABB5"
+      }
+    },
+    "sound": true,
+    "font": "https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&display=swap",
+    "max_visible_items": 8
+  },
+  "modal": {
+    "width": 28,
+    "max_height": 82,
+    "corner_radius": 0.9,
+    "field_corner_radius": 0.55,
+    "button_corner_radius": 0.55,
+    "padding": 1.3,
+    "gap": 0.75,
+    "input_height": 3.1,
+    "button_height": 3.2,
+    "border_width": 1,
+    "shadow": true,
+    "animations": {
+      "onOpen": "popIn",
+      "onClose": "popOut",
+      "onItems": "slideInBottom"
+    },
+    "colors": {
+      "overlay": "rgba(6, 6, 8, 0.8)",
+      "background": "#131316",
+      "surface": "#1B1B20",
+      "surface_hover": "#232329",
+      "input": "#0F0F12",
+      "input_hover": "#141418",
+      "input_focus": "#19191E",
+      "primary": "#FF3837",
+      "primary_text": "#FFFFFF",
+      "text": "#F4F4F6",
+      "muted": "#95959F",
+      "placeholder": "#5F5F69",
+      "border": "rgba(255, 56, 55, 0.12)",
+      "error": "#FF6B81",
+      "success": "#4ADE9B",
+      "cancel": "#25252B",
+      "cancel_text": "#F4F4F6"
+    },
+    "typography": {
+      "title_size": 1.3,
+      "description_size": 0.78,
+      "label_size": 0.8,
+      "input_size": 0.82,
+      "hint_size": 0.68,
+      "button_size": 0.7
+    },
+    "font": "https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&display=swap"
+  },
+  "help": {
+    "width": 30,
+    "default_position": {
+      "x": "3.8%",
+      "y": "3.8%"
+    },
+    "corner_radius": 0.6,
+    "key_corner_radius": 0.35,
+    "shadow": true,
+    "key_style": "filled",
+    "animations": {
+      "onOpen": "slideInBottom",
+      "onClose": "slideOutBottom"
+    },
+    "colors": {
+      "background": "rgba(15, 15, 18, 0.92)",
+      "primary": "#FF3837",
+      "text": "#F4F4F6",
+      "key_background": "#FFEDED",
+      "key_text": "#2A1212",
+      "key_border": "rgba(255, 56, 55, 0.55)"
+    },
+    "font": "https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&display=swap"
+  },
+  "notifications": {
+    "width": 9.5,
+    "default_position": {
+      "x": "96.2%",
+      "y": "96.2%",
+      "anchor": "bottom-right"
+    },
+    "corner_radius": 0.7,
+    "shadow": true,
+    "max_visible": 3,
+    "duration": 5000,
+    "animations": {
+      "onOpen": "slideInRight",
+      "onClose": "slideOutRight"
+    },
+    "colors": {
+      "background": "rgba(15, 15, 18, 0.95)",
+      "primary": "#FF3837",
+      "text": "#F4F4F6",
+      "muted": "#ABABB5",
+      "success": "#4ADE9B",
+      "warning": "#F5C26B",
+      "error": "#FF6B81"
+    },
+    "font": "https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&display=swap"
+  },
+  "skillcheck": {
+    "size": 7.5,
+    "stroke_width": 7,
+    "position": {
+      "x": "50%",
+      "y": "76%"
+    },
+    "shadow": true,
+    "colors": {
+      "background": "rgba(15, 15, 18, 0.92)",
+      "track": "rgba(255, 255, 255, 0.08)",
+      "zone": "#FF3837",
+      "needle": "#F4F4F6",
+      "text": "#F4F4F6",
+      "muted": "#ABABB5",
+      "key_background": "#1C1C21",
+      "key_border": "rgba(255, 255, 255, 0.12)",
+      "success": "#4ADE9B",
+      "fail": "#FF6B81"
+    },
+    "font": "https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&display=swap",
+    "animations": {
+      "onOpen": "scaleIn",
+      "onClose": "fadeOut",
+      "feedback": true
+    },
+    "sound": true
+  },
+  "interaction": {
+    "scale": 1,
+    "inactive_scale": 0.86,
+    "min_opacity": 0.45,
+    "corner_radius": 0.55,
+    "shadow": true,
+    "show_label_when_inactive": false,
+    "animations": {
+      "appear": "pop",
+      "duration": 0.18
+    },
+    "colors": {
+      "background": "rgba(15, 15, 18, 0.92)",
+      "text": "#F4F4F6",
+      "muted": "#ABABB5",
+      "primary": "#FF3837",
+      "key_background": "#1C1C21",
+      "key_text": "#FFFFFF"
+    },
+    "font": "https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&display=swap"
+  },
+  "radial": {
+    "size": 25,
+    "inner_radius": 0.42,
+    "gap": 2.2,
+    "corner_radius": 2.2,
+    "max_items": 8,
+    "position": {
+      "x": 50,
+      "y": 50
+    },
+    "show_center_label": true,
+    "show_labels": true,
+    "overlay": true,
+    "shadow": true,
+    "sound": true,
+    "animations": {
+      "onOpen": "popIn",
+      "onClose": "popOut"
+    },
+    "colors": {
+      "overlay": "rgba(6, 6, 8, 0.45)",
+      "background": "rgba(15, 15, 18, 0.92)",
+      "segment": "#1C1C21",
+      "segment_hover": "#2A2A31",
+      "segment_disabled": "#141417",
+      "primary": "#FF3837",
+      "text": "#F4F4F6",
+      "muted": "#ABABB5",
+      "border": "rgba(255, 255, 255, 0.06)"
+    },
+    "font": "https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&display=swap"
+  }
+}

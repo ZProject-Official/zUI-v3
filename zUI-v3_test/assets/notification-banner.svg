@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="260" viewBox="0 0 960 260">
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#29292e"/><stop offset="1" stop-color="#111114"/></linearGradient>
+    <linearGradient id="accent"><stop stop-color="#ff3837"/><stop offset="1" stop-color="#a82135"/></linearGradient>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h960v260H0z"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity=".055" stroke-width="1">
+    <path d="M500-100 170 350M600-100 270 350M700-100 370 350M800-100 470 350M900-100 570 350M1000-100 670 350M1100-100 770 350"/>
+    <path d="M0 60h960M0 130h960M0 200h960"/>
+  </g>
+  <path fill="url(#accent)" d="m780-40-220 340h80L860-40z"/>
+  <path fill="#ff3837" opacity=".13" d="m884-40-220 340h130L1014-40z"/>
+  <path fill="none" stroke="#ff6867" stroke-width="2" d="m754-40-220 340"/>
+  <text x="58" y="148" fill="#fff" font-family="Arial, sans-serif" font-size="90" font-weight="700" letter-spacing="-5">zUI</text>
+  <text x="65" y="190" fill="#b7b7c0" font-family="Arial, sans-serif" font-size="17" letter-spacing="6">NOTIFICATIONS</text>
+</svg>

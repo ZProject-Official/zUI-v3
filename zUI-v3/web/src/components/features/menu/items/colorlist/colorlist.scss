@@ -1,0 +1,50 @@
+.menu_colorlist {
+  width: 100%;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 4%;
+}
+
+.menu_colorlist_viewport {
+  min-width: 0;
+  height: calc(var(--menu-item-icon-height) * 1.45);
+  padding: 2px 0;
+  box-sizing: content-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.menu_colorlist_swatch {
+  display: block;
+  height: 100%;
+  aspect-ratio: 1;
+  flex-shrink: 0;
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.55),
+    0 1px 5px rgba(0, 0, 0, 0.4);
+}
+
+.menu_colorlist_arrow {
+  width: auto !important;
+  height: calc(var(--menu-item-icon-height) * 0.72) !important;
+
+  path {
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+}
+
+.menu_colorlist_arrow_left {
+  transform: rotate(180deg);
+}
+
+.menu_colorlist_disabled {
+  opacity: 0.45;
+}

@@ -1,0 +1,283 @@
+.menu_colorpicker_swatch {
+  width: calc(var(--menu-item-icon-height) * 1.3);
+  height: calc(var(--menu-item-icon-height) * 1.3);
+  flex-shrink: 0;
+  box-sizing: border-box;
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  border-radius: 0.25em;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.3);
+  background-size:
+    100% 100%,
+    8px 8px;
+}
+
+.menu_colorpicker_panel {
+  position: fixed;
+  z-index: 10000;
+  width: min(208px, 85vw);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-sizing: border-box;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.5);
+  outline: none;
+}
+
+.menu_colorpicker_saturation {
+  width: 100%;
+  aspect-ratio: 2.1;
+  position: relative;
+  border-radius: 6px;
+  cursor: crosshair;
+  touch-action: none;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+  background-image:
+    linear-gradient(to top, black, transparent), linear-gradient(to right, white, transparent);
+
+  span {
+    width: 12px;
+    height: 12px;
+    position: absolute;
+    border: 2px solid white;
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.6);
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+  }
+}
+
+.menu_colorpicker_hue {
+  width: 100%;
+  height: 10px;
+  position: relative;
+  border-radius: 100em;
+  cursor: pointer;
+  touch-action: none;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08);
+  background: linear-gradient(to right, #f00, #ff0, #0f0, #0ff, #00f, #f0f, #f00);
+
+  span {
+    width: 14px;
+    height: 14px;
+    position: absolute;
+    top: 50%;
+    border: 2px solid white;
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.6);
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+  }
+}
+
+.menu_colorpicker_opacity_field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-bottom: 2px;
+}
+
+.menu_colorpicker_opacity_label {
+  display: flex;
+  justify-content: space-between;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 10.5px;
+}
+
+.menu_colorpicker_opacity {
+  appearance: none;
+  width: 100%;
+  height: 10px;
+  margin: 0;
+  border: 0;
+  border-radius: 100em;
+  background-size:
+    100% 100%,
+    8px 8px;
+  cursor: pointer;
+  touch-action: none;
+
+  &::-webkit-slider-thumb {
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    box-sizing: border-box;
+    border: 2px solid white;
+    border-radius: 50%;
+    background: transparent;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.6);
+  }
+
+  &::-moz-range-thumb {
+    width: 14px;
+    height: 14px;
+    border: 2px solid white;
+    border-radius: 50%;
+    background: transparent;
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.6);
+  }
+
+  &:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 4px;
+  }
+}
+
+.menu_colorpicker_field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.menu_colorpicker_modes {
+  display: flex;
+  width: 100%;
+  padding: 2px;
+  gap: 2px;
+  box-sizing: border-box;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.3);
+
+  button {
+    flex: 1;
+    padding: 6px 0;
+    border: 0;
+    border-radius: 4px;
+    background: transparent;
+    color: rgba(255, 255, 255, 0.5);
+    font: inherit;
+    font-size: 10.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+      background-color 0.15s ease,
+      color 0.15s ease;
+
+    &:hover {
+      color: white;
+    }
+  }
+}
+
+.menu_colorpicker_mode_active {
+  background: rgba(255, 255, 255, 0.14) !important;
+  color: white !important;
+}
+
+.menu_colorpicker_hexfield {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 0 8px;
+  box-sizing: border-box;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.3);
+  transition: border-color 0.15s ease;
+
+  &:focus-within {
+    border-color: rgba(255, 255, 255, 0.35);
+  }
+
+  .menu_colorpicker_hexfield_prefix {
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+  input {
+    width: 100%;
+    min-width: 0;
+    padding: 7px 0;
+    border: 0;
+    outline: none;
+    background: transparent;
+    color: white;
+    font: inherit;
+    font-size: 12px;
+    letter-spacing: 0.03em;
+  }
+}
+
+.menu_colorpicker_rgb {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+}
+
+.menu_colorpicker_rgb_field {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 6px;
+  box-sizing: border-box;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.3);
+  transition: border-color 0.15s ease;
+
+  &:focus-within {
+    border-color: rgba(255, 255, 255, 0.35);
+  }
+
+  span {
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 9.5px;
+    font-weight: 700;
+  }
+
+  input {
+    width: 100%;
+    min-width: 0;
+    padding: 7px 0;
+    border: 0;
+    outline: none;
+    background: transparent;
+    color: white;
+    font: inherit;
+    font-size: 11.5px;
+    appearance: textfield;
+    -moz-appearance: textfield;
+
+    &::-webkit-outer-spin-button,
+    &::-webkit-inner-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+  }
+}
+
+.menu_colorpicker_actions {
+  display: flex;
+  gap: 6px;
+
+  button {
+    flex: 1;
+    padding: 7px 0;
+    border: 0;
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    font: inherit;
+    font-size: 11.5px;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+      background-color 0.15s ease,
+      filter 0.15s ease;
+
+    &:hover {
+      background: rgba(255, 255, 255, 0.18);
+    }
+  }
+}
+
+.menu_colorpicker_actions_submit {
+  &:hover {
+    filter: brightness(1.1);
+  }
+}

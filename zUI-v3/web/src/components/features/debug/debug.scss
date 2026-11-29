@@ -1,0 +1,43 @@
+.zui_debug {
+  position: fixed;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 9999;
+  min-width: 15rem;
+  padding: 0.6rem 0.8rem;
+  border-radius: 0.6rem;
+  background: rgba(15, 15, 18, 0.88);
+  border: 1px solid rgba(255, 56, 55, 0.35);
+  color: #f4f4f6;
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 0.7rem;
+  pointer-events: none;
+
+  header {
+    margin-bottom: 0.35rem;
+    color: #ff3837;
+    font-weight: 700;
+  }
+
+  dl {
+    margin: 0;
+    display: grid;
+    gap: 0.15rem;
+
+    div {
+      display: flex;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+  }
+
+  dt {
+    color: #ababb5;
+  }
+
+  dd {
+    margin: 0;
+    font-variant-numeric: tabular-nums;
+  }
+}

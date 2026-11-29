@@ -1,0 +1,51 @@
+.context_checkbox {
+  position: relative;
+  width: calc(var(--context-item-icon-height) * 2);
+  height: var(--context-item-icon-height);
+  flex-shrink: 0;
+  border-radius: 100em;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  transition: background-color 0.25s ease;
+
+  .context_checkbox_thumb {
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    width: auto;
+    height: 75%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: white;
+    transform: translateY(-50%);
+    transition:
+      left 0.25s ease,
+      transform 0.25s ease;
+  }
+
+  &.context_checkbox_checked .context_checkbox_thumb {
+    left: 95%;
+    transform: translate(-100%, -50%);
+  }
+}
+
+.context_checkbox_default {
+  display: flex;
+  width: var(--context-item-icon-height);
+  height: var(--context-item-icon-height);
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  border: 2px solid;
+  border-radius: 0.2em;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+
+  span {
+    color: white;
+    font-size: calc(var(--context-item-icon-height) * 0.8);
+    font-weight: 700;
+    line-height: 1;
+  }
+}

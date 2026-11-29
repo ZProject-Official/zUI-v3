@@ -1,0 +1,173 @@
+.zui_interactions {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+  z-index: 1;
+}
+
+.zui_interaction {
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: calc(1.45vh * var(--zui-ia-scale, 1));
+  will-change: transform;
+  contain: layout style;
+  --zui-ia-p: 0;
+  --zui-ia-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.zui_interaction_dot {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 0.62em;
+  height: 0.62em;
+  border-radius: 50%;
+  background: var(--zui-ia-text);
+  box-shadow:
+    0 0 0 0.22em rgba(255, 255, 255, 0.16),
+    0 0.15em 0.6em rgba(0, 0, 0, 0.45);
+  opacity: calc(var(--zui-ia-min-opacity) + (1 - var(--zui-ia-min-opacity)) * var(--zui-ia-p));
+  transform: translate(-50%, -50%) scale(calc(var(--zui-ia-inactive-scale) + (1 - var(--zui-ia-inactive-scale)) * var(--zui-ia-p)));
+  transition:
+    opacity var(--zui-ia-duration) ease-out,
+    transform var(--zui-ia-duration) var(--zui-ia-ease);
+}
+
+.zui_interaction_card {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6em;
+  padding: 0.3em 1em 0.3em 0.3em;
+  box-sizing: border-box;
+  white-space: nowrap;
+  color: var(--zui-ia-text);
+  background: var(--zui-ia-background);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: var(--zui-ia-radius);
+  box-shadow: var(--zui-ia-shadow);
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0.82);
+  transform-origin: center;
+  transition:
+    opacity var(--zui-ia-duration) ease-out,
+    transform var(--zui-ia-duration) var(--zui-ia-ease);
+
+  &::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -0.5em;
+    width: 2.4em;
+    height: 0.16em;
+    border-radius: 0.16em;
+    background: var(--zui-ia-primary);
+    transform: translateX(-50%) scaleX(0);
+    transition: transform calc(var(--zui-ia-duration) * 1.6) var(--zui-ia-ease);
+  }
+}
+
+.zui_interaction_key {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.9em;
+  height: 1.9em;
+  padding: 0 0.5em;
+  box-sizing: border-box;
+  border-radius: 999px;
+  font-size: 0.82em;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--zui-ia-key-text);
+  background: var(--zui-ia-primary);
+}
+
+.zui_interaction_label {
+  max-width: 22em;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-size: 0.84em;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+}
+
+.zui_interaction--label-always[data-visible="true"] {
+  .zui_interaction_dot {
+    opacity: 0;
+  }
+
+  .zui_interaction_card {
+    opacity: calc(var(--zui-ia-min-opacity) + (1 - var(--zui-ia-min-opacity)) * var(--zui-ia-p));
+    transform: translate(-50%, -50%) scale(var(--zui-ia-inactive-scale));
+  }
+
+  .zui_interaction_key {
+    color: var(--zui-ia-text);
+    background: var(--zui-ia-key-background);
+  }
+}
+
+.zui_interaction[data-active="true"] {
+  .zui_interaction_dot {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.2);
+  }
+
+  .zui_interaction_card {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+
+    &::after {
+      transform: translateX(-50%) scaleX(1);
+    }
+  }
+
+  .zui_interaction_key {
+    color: var(--zui-ia-key-text);
+    background: var(--zui-ia-primary);
+  }
+}
+
+.zui_interaction[data-visible="false"] {
+  .zui_interaction_dot,
+  .zui_interaction_card {
+    opacity: 0;
+  }
+
+  .zui_interaction_dot {
+    transform: translate(-50%, -50%) scale(0);
+  }
+}
+
+.zui_interaction--appear-fade {
+  .zui_interaction_card {
+    transform: translate(-50%, -50%);
+  }
+
+  &[data-active="true"] .zui_interaction_card {
+    transform: translate(-50%, -50%);
+  }
+}
+
+.zui_interaction--appear-none {
+  .zui_interaction_dot,
+  .zui_interaction_card,
+  .zui_interaction_card::after {
+    transition: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .zui_interaction_dot,
+  .zui_interaction_card,
+  .zui_interaction_card::after {
+    transition: none !important;
+  }
+}

@@ -1,0 +1,37 @@
+.menu_textarea {
+  width: 100%;
+  height: calc(var(--menu-item-icon-height) * 1.5);
+  padding: 0 3%;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+  border: 1px solid transparent;
+  border-radius: 0.25em;
+  background: rgba(17, 17, 17, 0.5);
+  transition:
+    border-color 0.2s ease,
+    background-color 0.2s ease;
+
+  input {
+    width: 100%;
+    min-width: 0;
+    padding: 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: white;
+    font-family: var(--custom-menu-font, sans-serif);
+    font-size: calc(var(--menu-item-description-size) * 1.15);
+    text-overflow: ellipsis;
+
+    &::placeholder {
+      color: white;
+      opacity: 0.5;
+    }
+  }
+
+  &.menu_textarea_focused {
+    border-color: rgba(255, 255, 255, 0.45);
+    background: rgba(17, 17, 17, 0.8);
+  }
+}

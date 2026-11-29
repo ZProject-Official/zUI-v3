@@ -1,0 +1,114 @@
+.context_base_item {
+  --context-item-title-size: clamp(0.5rem, 1vh, 0.9rem);
+  --context-item-description-size: clamp(0.4rem, 0.75vh, 0.7rem);
+  --context-item-right-size: clamp(0.5rem, 1vh, 0.9rem);
+  --context-item-icon-height: 12px;
+  --item-badge-size: var(--context-item-icon-height);
+  --context-item-primary: #fff;
+
+  position: relative;
+  display: flex;
+  width: 100%;
+  min-height: clamp(30px, 3.6vh, 44px);
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+  padding-top: min(1%, 4px);
+  padding-right: clamp(6px, 4%, 10px);
+  padding-bottom: min(1%, 4px);
+  padding-left: clamp(10px, 6%, 14px);
+  cursor: pointer;
+  transition: filter 120ms ease;
+
+  &.context_base_item_disabled {
+    cursor: not-allowed;
+    filter: saturate(0.45);
+  }
+
+  .context_base_item_hover {
+    position: absolute;
+    z-index: 1;
+    inset: 0;
+    box-sizing: border-box;
+    pointer-events: none;
+  }
+
+  .context_base_item_left {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    min-width: 0;
+    height: 100%;
+    flex: 1;
+    align-items: center;
+    gap: clamp(4px, 3%, 7px);
+  }
+
+  .context_base_item_informations {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    min-width: 0;
+    height: 100%;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 1px;
+    overflow: hidden;
+  }
+
+  .context_base_item_title {
+    max-width: 100%;
+    overflow: hidden;
+    font-size: var(--context-item-title-size);
+    font-weight: 500;
+    line-height: 1;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .context_base_item_description {
+    max-width: 100%;
+    overflow: hidden;
+    font-size: var(--context-item-description-size);
+    font-weight: 300;
+    line-height: 1;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .context_base_item_right {
+    position: relative;
+    z-index: 2;
+    min-width: 0;
+    align-items: center;
+  }
+
+  .context_base_item_right_component {
+    z-index: 2;
+    display: flex;
+    min-width: 0;
+    flex: 1;
+    align-items: center;
+    justify-content: flex-end;
+  }
+
+  .context_base_item_right_label {
+    z-index: 2;
+    min-width: 0;
+    overflow: hidden;
+    font-size: var(--context-item-right-size);
+    line-height: 1;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  svg {
+    z-index: 2;
+    width: auto;
+    height: var(--context-item-icon-height);
+    flex-shrink: 0;
+  }
+}

@@ -1,0 +1,20 @@
+.context_separator {
+  display: flex;
+  width: 100%;
+  min-height: clamp(22px, 2.6vh, 32px);
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: min(1%, 4px) min(2.5%, 10px);
+  overflow: hidden;
+
+  span {
+    max-width: 100%;
+    overflow: hidden;
+    font-size: clamp(0.55rem, 1vh, 0.85rem);
+    font-weight: 500;
+    line-height: 1;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}

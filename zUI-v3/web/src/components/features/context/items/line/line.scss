@@ -1,0 +1,14 @@
+.context_line_container {
+  display: flex;
+  width: 100%;
+  min-height: clamp(12px, 1.8vh, 24px);
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+
+  .context_line {
+    width: 80%;
+    height: clamp(2px, 0.4vh, 6px);
+    border-radius: 100em;
+  }
+}
