@@ -154,7 +154,7 @@ Signature :
 zUI.CreateSubMenu(parent, title, subtitle, description, theme, banner)
 ```
 
-Si aucun thème n'est fourni, le sous-menu hérite du thème de son parent.
+Si aucun thème ou aucune bannière n'est fourni, le sous-menu hérite de ceux de son parent.
 
 Un bouton peut ouvrir directement un sous-menu :
 

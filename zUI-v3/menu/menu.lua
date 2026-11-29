@@ -76,7 +76,8 @@ function zUI.CreateSubMenu(parent, title, subtitle, description, theme, banner)
     else
         self.theme = CACHE["menus"][resource][parent].theme
     end
-    self.banner = banner
+    -- Like the theme, the banner comes from the parent menu when none is given.
+    self.banner = banner or CACHE["menus"][resource][parent].banner
     self.items_managers = {}
     self.current_tab = 1
     self.visible = false
