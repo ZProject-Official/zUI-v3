@@ -33,6 +33,7 @@ end)
 
 RegisterCommand("zUI.SetEditMode", function()
     if UTILS.IsKeybindCapturing and UTILS.IsKeybindCapturing() then return end
+    if not UTILS.CanOpenEditMode() then return end
     SendNUIMessage({
         action = "zUIv3:webapp:show_edit_mode",
     })

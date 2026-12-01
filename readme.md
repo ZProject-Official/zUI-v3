@@ -1827,6 +1827,37 @@ Commande :
 zUI.SetEditMode
 ```
 
+Le joueur peut changer la touche dans **Paramètres › Raccourcis clavier › FiveM**. Chaque action y a une touche principale et une touche secondaire : si F7 reste en touche principale et que la nouvelle touche est placée en secondaire, les deux ouvrent le mode édition.
+
+### Restreindre l'accès
+
+Par défaut, tous les joueurs peuvent ouvrir le mode édition. Pour le réserver à certains joueurs (par exemple si zUI ne sert qu'à un menu admin), définissez `edit_mode.can_open` dans `config.lua` :
+
+```lua
+-- config.lua
+edit_mode = {
+    can_open = function()
+        return LocalPlayer.state.isAdmin
+    end,
+},
+```
+
+La fonction est appelée à chaque appui sur la touche. Si elle retourne `false` ou `nil`, ou si elle lève une erreur (affichée dans F8), le mode édition ne s'ouvre pas, sans message pour le joueur.
+
+Comme la règle d'accès vit souvent dans une autre ressource (framework, système d'admin), elle peut aussi être définie depuis cette ressource :
+
+```lua
+local zUI = exports["zUI-v3"]:getObject()
+
+zUI.SetEditModeCondition(function()
+    return isAdmin
+end)
+```
+
+`zUI.SetEditModeCondition` remplace la condition de `config.lua` ; `zUI.SetEditModeCondition(nil)` la rétablit. Si la ressource qui a défini la condition est arrêtée, l'appel échoue et le mode édition reste fermé jusqu'à ce qu'une nouvelle condition soit définie.
+
+Cette restriction est côté client : elle sert à masquer un outil inutile aux joueurs, pas à protéger une action sensible. Le mode édition ne modifie que la disposition de l'interface du joueur lui-même.
+
 Pour vider les données locales de l'interface :
 
 ```text
